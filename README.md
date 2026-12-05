@@ -24,6 +24,16 @@ npm run browser:install
 
 Figma REST 使用本机环境变量 `FIGMA_TOKEN`（需要文件内容和评论读取权限）。也支持由 Figma MCP 导出统一快照。令牌、浏览器 storage state、设备会话和产物不提交 Git。
 
+## 开工前：把实现规则装进研发仓库
+
+```bash
+python3 scripts/install_ui_skill.py --project "/研发仓库的绝对路径"
+```
+
+命令把 [ui-implementation](.agents/skills/ui-implementation/SKILL.md) 装到研发仓库的 `.agents/skills/`，并在根规则文件（`AGENTS.md` 或非空的 `AGENTS.override.md`）加入必读入口，保留原有规则。可重复运行；遇到不同的同名 Skill 或已编辑的安装区块时会停止，提示人工合并。
+
+实现规则包含一条硬约束：**能用代码实现的都用代码实现**——布局、文字、基础图形、圆角、描边、阴影、渐变、图标和常规动效都用代码还原，文字不得转图；只有插画、照片、复杂纹理等代码无法忠实还原的视觉效果才使用切图，且必须注明来源节点和不能用代码实现的原因。验收时会按此核对，视觉一致不能抵消用切图绕过实现。
+
 ## 一、采集与比对
 
 在项目中复制 [原生配置](examples/native-review.json) 或 [Web 配置](examples/web-review.json) 为 `config/页面.local.json`，填入实际 Figma 链接和运行入口。原生示例是 Android Appium；iOS 需核对坐标单位后修改平台字段，鸿蒙优先按[统一快照规范](docs/接入与快照规范.md)接入。相对路径按配置文件所在目录解析。

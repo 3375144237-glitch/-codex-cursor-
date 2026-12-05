@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "coordinate_unit": "logical_px",
+  "platform": "web",
+  "viewport": {
+    "width": 360,
+    "height": 640
+  },
+  "elements": [
+    {
+      "id": "body > header:nth-of-type(1)",
+      "selector": "body > header:nth-of-type(1)",
+      "key": "",
+      "name": "COURSE / UI REVIEW",
+      "type": "HEADER",
+      "text": "COURSE / UI REVIEW",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 70
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 16,
+        "font_weight": 400,
+        "border_width": 0,
+        "padding_top": 20,
+        "padding_right": 20,
+        "padding_bottom": 20,
+        "padding_left": 20,
+        "border_radius": 0,
+        "color": "#ffffffff",
+        "background_color": "#153b42ff"
+      },
+      "mapped_design_ids": []
+    },
+    {
+      "id": "[data-ui-review=\"card\"]",
+      "selector": "[data-ui-review=\"card\"]",
+      "key": "card",
+      "name": "card",
+      "type": "MAIN",
+      "text": null,
+      "bbox": {
+        "x": 24,
+        "y": 100,
+        "width": 328,
+        "height": 180
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 16,
+        "font_weight": 400,
+        "border_width": 0,
+        "padding_top": 16,
+        "padding_right": 16,
+        "padding_bottom": 16,
+        "padding_left": 16,
+        "border_radius": 12,
+        "color": "#000000ff",
+        "background_color": "#ffffffff"
+      },
+      "mapped_design_ids": [
+        "[data-ui-review=\"card\"]"
+      ]
+    },
+    {
+      "id": "#title",
+      "selector": "#title",
+      "key": "title",
+      "name": "title",
+      "type": "H1",
+      "text": "Design systems course",
+      "bbox": {
+        "x": 40,
+        "y": 116,
+        "width": 296,
+        "height": 28
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 20,
+        "font_weight": 700,
+        "line_height": 28,
+        "border_width": 0,
+        "padding_top": 0,
+        "padding_right": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "border_radius": 0,
+        "color": "#000000ff",
+        "background_color": "#00000000"
+      },
+      "mapped_design_ids": [
+        "#title"
+      ]
+    },
+    {
+      "id": "body > main:nth-of-type(1) > p:nth-of-type(1)",
+      "selector": "body > main:nth-of-type(1) > p:nth-of-type(1)",
+      "key": "",
+      "name": "Build interfaces with precise spacing.",
+      "type": "P",
+      "text": "Build interfaces with precise spacing.",
+      "bbox": {
+        "x": 40,
+        "y": 158,
+        "width": 296,
+        "height": 16
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 14,
+        "font_weight": 400,
+        "border_width": 0,
+        "padding_top": 0,
+        "padding_right": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "border_radius": 0,
+        "color": "#000000ff",
+        "background_color": "#00000000"
+      },
+      "mapped_design_ids": []
+    }
+  ],
+  "environment": {
+    "browser": "156.0.8078.80",
+    "dpr": 2,
+    "locale": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "color_scheme": "light",
+    "viewport": {
+      "width": 360,
+      "height": 640
+    },
+    "full_page": false,
+    "page_identity": "ba636774b7fa0249f264d0fda146594a2b498a719b27e5af1abc3ed0997b88b5"
+  }
+}

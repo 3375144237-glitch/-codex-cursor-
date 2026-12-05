@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "coordinate_unit": "logical_px",
+  "platform": "web",
+  "viewport": {
+    "width": 360,
+    "height": 640
+  },
+  "elements": [
+    {
+      "id": "[data-ui-review=\"card\"]",
+      "selector": "[data-ui-review=\"card\"]",
+      "key": "card",
+      "name": "card",
+      "type": "MAIN",
+      "text": null,
+      "bbox": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 180
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 16,
+        "font_weight": 400,
+        "border_width": 0,
+        "padding_top": 16,
+        "padding_right": 16,
+        "padding_bottom": 16,
+        "padding_left": 16,
+        "border_radius": 12,
+        "color": "#000000ff",
+        "background_color": "#ffffffff"
+      },
+      "mapped_design_ids": []
+    },
+    {
+      "id": "#title",
+      "selector": "#title",
+      "key": "title",
+      "name": "title",
+      "type": "H1",
+      "text": "Design systems course",
+      "bbox": {
+        "x": 32,
+        "y": 116,
+        "width": 296,
+        "height": 28
+      },
+      "style": {
+        "font_family": "Arial",
+        "font_size": 20,
+        "font_weight": 700,
+        "line_height": 28,
+        "border_width": 0,
+        "padding_top": 0,
+        "padding_right": 0,
+        "padding_bottom": 0,
+        "padding_left": 0,
+        "border_radius": 0,
+        "color": "#000000ff",
+        "background_color": "#00000000"
+      },
+      "mapped_design_ids": []
+    }
+  ],
+  "environment": {
+    "browser": "156.0.8078.80",
+    "dpr": 2,
+    "locale": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "color_scheme": "light",
+    "viewport": {
+      "width": 360,
+      "height": 640
+    },
+    "full_page": false,
+    "page_identity": "e09a1c535582951571afa0ebfae38959547439323bea4ee6cf8abe1e58c9d86f"
+  },
+  "version": "synthetic-web-v1",
+  "instructions": {
+    "comments": {
+      "status": "empty"
+    },
+    "annotations": {
+      "status": "empty"
+    },
+    "measurements": {
+      "status": "empty"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": 2,
+  "case": "web-smoke",
+  "state": "default",
+  "context": {
+    "case": "web-smoke",
+    "state": "default",
+    "platform": "web",
+    "environment": {
+      "browser": "156.0.8078.80",
+      "dpr": 2,
+      "locale": "zh-CN",
+      "timezone": "Asia/Shanghai",
+      "color_scheme": "light",
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "full_page": false,
+      "page_identity": "ba636774b7fa0249f264d0fda146594a2b498a719b27e5af1abc3ed0997b88b5"
+    },
+    "viewport": {
+      "width": 360,
+      "height": 640
+    },
+    "baseline": "a0dbdbb240d4a230cc6996c0be916c38395331846ddf46a1055c5493f53c2946",
+    "tolerances": {
+      "position": 1,
+      "size": 1,
+      "style": 0.5
+    },
+    "check_rules": {
+      "[data-ui-review=\"card\"]": {
+        "properties": [
+          "x",
+          "y",
+          "width",
+          "height",
+          "font_size",
+          "padding_left"
+        ]
+      },
+      "#title": {
+        "properties": [
+          "x",
+          "y",
+          "width",
+          "height",
+          "font_size",
+          "padding_left"
+        ]
+      }
+    }
+  },
+  "design": {
+    "version": "synthetic-web-v1",
+    "viewport": {
+      "width": 360,
+      "height": 640
+    }
+  },
+  "actual": {
+    "platform": "web",
+    "viewport": {
+      "width": 360,
+      "height": 640
+    }
+  },
+  "coverage": {
+    "elements": 2,
+    "checks": 14,
+    "out_of_scope": 0,
+    "verified_checks": 14,
+    "pass": 14,
+    "fail": 0,
+    "unknown": 0,
+    "complete": true
+  },
+  "warnings": [],
+  "checks": [
+    {
+      "id": "UI-be87b0c6f386",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "presence",
+      "expected": true,
+      "actual": true,
+      "delta": null,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-35efb8f01e42",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "x",
+      "expected": 16,
+      "actual": 16,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-fa50fda75b12",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "y",
+      "expected": 100,
+      "actual": 100,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-5f75b1327289",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "width",
+      "expected": 328,
+      "actual": 328,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-a4a0763dceef",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "height",
+      "expected": 180,
+      "actual": 180,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-ff1a8feea3b2",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "font_size",
+      "expected": 16,
+      "actual": 16,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-ebec8e319714",
+      "design_id": "[data-ui-review=\"card\"]",
+      "element": "card",
+      "property": "padding_left",
+      "expected": 16,
+      "actual": 16,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-b6df925eecb4",
+      "design_id": "#title",
+      "element": "title",
+      "property": "presence",
+      "expected": true,
+      "actual": true,
+      "delta": null,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-76946bd6cc59",
+      "design_id": "#title",
+      "element": "title",
+      "property": "x",
+      "expected": 32,
+      "actual": 32,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-82fd811ef5dd",
+      "design_id": "#title",
+      "element": "title",
+      "property": "y",
+      "expected": 116,
+      "actual": 116,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-63951a984325",
+      "design_id": "#title",
+      "element": "title",
+      "property": "width",
+      "expected": 296,
+      "actual": 296,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-f115e69edd61",
+      "design_id": "#title",
+      "element": "title",
+      "property": "height",
+      "expected": 28,
+      "actual": 28,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-012bafac06ed",
+      "design_id": "#title",
+      "element": "title",
+      "property": "font_size",
+      "expected": 20,
+      "actual": 20,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    },
+    {
+      "id": "UI-ccc0cf76dd8f",
+      "design_id": "#title",
+      "element": "title",
+      "property": "padding_left",
+      "expected": 0,
+      "actual": 0,
+      "delta": 0,
+      "result": "pass",
+      "reason": "",
+      "mapping_confirmed": true,
+      "basis_complete": true,
+      "match_method": "explicit"
+    }
+  ],
+  "findings": [],
+  "retest": [
+    {
+      "id": "UI-35efb8f01e42",
+      "element": "card",
+      "property": "x",
+      "result": "resolved"
+    },
+    {
+      "id": "UI-76946bd6cc59",
+      "element": "title",
+      "property": "x",
+      "result": "resolved"
+    }
+  ],
+  "suggested_mappings": {
+    "[data-ui-review=\"card\"]": {
+      "selector": "[data-ui-review=\"card\"]",
+      "confirmed": true
+    },
+    "#title": {
+      "selector": "#title",
+      "confirmed": true
+    }
+  }
+}

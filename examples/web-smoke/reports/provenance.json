@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/presence",
+      "check_id": "UI-be87b0c6f386"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/x",
+      "check_id": "UI-35efb8f01e42"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/y",
+      "check_id": "UI-fa50fda75b12"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/width",
+      "check_id": "UI-5f75b1327289"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/height",
+      "check_id": "UI-a4a0763dceef"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/font_size",
+      "check_id": "UI-ff1a8feea3b2"
+    },
+    {
+      "doc": "01",
+      "row": "[data-ui-review=\"card\"]/padding_left",
+      "check_id": "UI-ebec8e319714"
+    },
+    {
+      "doc": "01",
+      "row": "#title/presence",
+      "check_id": "UI-b6df925eecb4"
+    },
+    {
+      "doc": "01",
+      "row": "#title/x",
+      "check_id": "UI-76946bd6cc59"
+    },
+    {
+      "doc": "01",
+      "row": "#title/y",
+      "check_id": "UI-82fd811ef5dd"
+    },
+    {
+      "doc": "01",
+      "row": "#title/width",
+      "check_id": "UI-63951a984325"
+    },
+    {
+      "doc": "01",
+      "row": "#title/height",
+      "check_id": "UI-f115e69edd61"
+    },
+    {
+      "doc": "01",
+      "row": "#title/font_size",
+      "check_id": "UI-012bafac06ed"
+    },
+    {
+      "doc": "01",
+      "row": "#title/padding_left",
+      "check_id": "UI-ccc0cf76dd8f"
+    },
+    {
+      "doc": "02",
+      "row": "FIX-001",
+      "check_id": "UI-35efb8f01e42",
+      "retest": "resolved"
+    },
+    {
+      "doc": "02",
+      "row": "FIX-002",
+      "check_id": "UI-76946bd6cc59",
+      "retest": "resolved"
+    }
+  ]
+}
